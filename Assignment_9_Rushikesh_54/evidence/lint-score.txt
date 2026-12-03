@@ -1,0 +1,9 @@
+(base) rushikesh@Rushikeshs-MacBook-Air A9 % pylint --persistent=no initial.py | tail -3
+-----------------------------------
+Your code has been rated at 6.67/10
+
+(base) rushikesh@Rushikeshs-MacBook-Air A9 % pylint --persistent=no csv_stats.py | tail -3
+------------------------------------
+Your code has been rated at 10.00/10
+
+(base) rushikesh@Rushikeshs-MacBook-Air A9 %

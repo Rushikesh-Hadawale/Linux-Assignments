@@ -1,0 +1,4 @@
+#!/bin/sh
+# Test-only mail command. Record the exact message in a local outbox.
+printf 'Subject: %s\nRecipient: %s\n' "$2" "$3" >> mail-test.out
+cat >> mail-test.out

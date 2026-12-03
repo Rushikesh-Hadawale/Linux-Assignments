@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "data-environment"
+version = "1.0.0"
+description = "Isolated data analysis environment"
+authors = ["Rushikesh"]
+package-mode = false
+[tool.poetry.dependencies]
+python = ">=3.12,<3.13"
+pandas = "2.2.3"
+numpy = "2.2.6"
+matplotlib = "3.10.3"
+python-dotenv = "1.1.0"
+[tool.poetry.group.dev.dependencies]
+pytest = "8.4.0"
+black = "25.1.0"

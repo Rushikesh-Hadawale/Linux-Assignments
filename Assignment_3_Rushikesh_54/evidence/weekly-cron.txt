@@ -1,0 +1,9 @@
+(base) rushikesh@Rushikeshs-MacBook-Air A3 % linux 'crontab -l | tail -1'
+0 2 * * 0 /opt/backup-lab/backup_rotate.sh /opt/backup-lab/sample /opt/backup-lab/backups >> /op
+t/backup-lab/weekly.log 2>&1
+(base) rushikesh@Rushikeshs-MacBook-Air A3 % linux 'tail -2 current.log'
+Created backup_2026-11-30.tar.gz
+2026-11-30 19:50:00 IST SUCCESS backup of /opt/backup-lab/sample (exit 0)
+(base) rushikesh@Rushikeshs-MacBook-Air A3 % linux 'ls backups'
+backup_2026-11-30.tar.gz
+(base) rushikesh@Rushikeshs-MacBook-Air A3 %

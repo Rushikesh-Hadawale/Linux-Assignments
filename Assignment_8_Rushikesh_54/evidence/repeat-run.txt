@@ -1,0 +1,20 @@
+(base) rushikesh@Rushikeshs-MacBook-Air A8 % linux 'docker compose restart app'
+ Container a8-app-1  Restarting
+ Container a8-app-1  Started
+(base) rushikesh@Rushikeshs-MacBook-Air A8 % linux 'sleep 4; curl -fsS localhost:18054/summary;
+echo'
+{"count": 3, "total": 450}
+(base) rushikesh@Rushikeshs-MacBook-Air A8 % linux 'docker compose exec -T db psql -U lab -d sal
+es -c "SELECT * FROM sales ORDER BY id;"'
+ id | amount
+----+--------
+  1 |    120
+  2 |    180
+  3 |    150
+(3 rows)
+
+(base) rushikesh@Rushikeshs-MacBook-Air A8 % linux 'docker compose logs --tail 3 app'
+app-1  | Redis readback: {"count": 3, "total": 450}
+app-1  | Redis readback: {"count": 3, "total": 450}
+app-1  | 172.18.0.1 - - [30/Nov/2026 14:23:06] "GET /summary HTTP/1.1" 200 -
+(base) rushikesh@Rushikeshs-MacBook-Air A8 %

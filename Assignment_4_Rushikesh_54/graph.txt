@@ -1,0 +1,8 @@
+*   624fba5 (HEAD -> main, tag: v1.0-beta) Merge feature/login into main
+|\  
+| * d0c2ec3 (feature/login) feat: add login greeting
+* | 10d5b51 docs: explain the integration exercise
+|/  
+* 6edefb2 docs: describe branch workflow
+* a52b8b7 docs: specify Python runtime
+* 380d9bb docs: introduce the project

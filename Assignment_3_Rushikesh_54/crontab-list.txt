@@ -1,0 +1,3 @@
+# Install the project at /opt/backup-lab and grant the cron user write access there.
+# Set MAIL_TO to the destination address after configuring a local mail transport.
+0 2 * * 0 /opt/backup-lab/backup_rotate.sh /opt/backup-lab/sample /opt/backup-lab/backups >> /opt/backup-lab/weekly.log 2>&1

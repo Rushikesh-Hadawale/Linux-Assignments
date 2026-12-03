@@ -1,0 +1,12 @@
+(base) rushikesh@Rushikeshs-MacBook-Air A9 % python -c "from initial import summarize; print(sum
+marize('scores.csv', 'score'))"
+(20.0, 15.0)
+(base) rushikesh@Rushikeshs-MacBook-Air A9 % python -c "from broken import summarize; summarize(
+'scores.csv', 'score')" 2>&1 | tail -3
+  File "/Users/rushikesh/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/pyt
+hon3.12/statistics.py", line 330, in _exact_ratio
+    raise TypeError(msg)
+TypeError: can't convert type 'str' to numerator/denominator
+(base) rushikesh@Rushikeshs-MacBook-Air A9 % python csv_stats.py scores.csv score
+Mean: 20 | Median: 15
+(base) rushikesh@Rushikeshs-MacBook-Air A9 %

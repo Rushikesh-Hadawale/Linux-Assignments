@@ -1,0 +1,17 @@
+(base) rushikesh@Rushikeshs-MacBook-Air A6 % source .venv/bin/activate
+((.venv) ) (base) rushikesh@Rushikeshs-MacBook-Air A6 % python --version
+Python 3.12.14
+((.venv) ) (base) rushikesh@Rushikeshs-MacBook-Air A6 % python -c "import sys; print(sys.prefix
+!= sys.base_prefix)"
+True
+((.venv) ) (base) rushikesh@Rushikeshs-MacBook-Air A6 % python read_env.py
+Database URL: sqlite:///data/project.db
+pandas 2.2.3 | numpy 2.2.6 | matplotlib 3.10.3
+((.venv) ) (base) rushikesh@Rushikeshs-MacBook-Air A6 % poetry check --lock >/dev/null 2>&1; ech
+o "Lock check exit: $?"
+Lock check exit: 0
+((.venv) ) (base) rushikesh@Rushikeshs-MacBook-Air A6 % python -m pytest --version; black --vers
+ion | head -1
+pytest 8.4.0
+black, 25.1.0 (compiled: yes)
+((.venv) ) (base) rushikesh@Rushikeshs-MacBook-Air A6 %

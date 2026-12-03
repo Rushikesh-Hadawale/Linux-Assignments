@@ -1,0 +1,8 @@
+python3.12 -m venv .venv
+source .venv/bin/activate
+pip install pandas==2.2.3 numpy==2.2.6 matplotlib==3.10.3 python-dotenv==1.1.0
+pip freeze > requirements.txt
+# The project and dev dependency declarations were written directly in pyproject.toml.
+poetry lock
+poetry install
+python read_env.py

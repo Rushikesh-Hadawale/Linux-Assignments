@@ -1,0 +1,21 @@
+(base) rushikesh@Rushikeshs-MacBook-Air A7 % linux 'sed -i "s/Hello from the Flask practical/Liv
+e update from the mounted file/" app.py'
+(base) rushikesh@Rushikeshs-MacBook-Air A7 % linux 'sleep 3; curl -fsS localhost:5000/'
+{
+  "message": "Live update from the mounted file",
+  "roll": 54
+}
+(base) rushikesh@Rushikeshs-MacBook-Air A7 % linux 'docker exec flask54 sh -c "pwd; ls; python -
+-version"'
+/app
+Dockerfile
+__pycache__
+app.py
+requirements.txt
+Python 3.12.10
+(base) rushikesh@Rushikeshs-MacBook-Air A7 % linux 'docker logs --tail 4 flask54 2>&1'
+172.17.0.1 - - [30/Nov/2026 14:20:36] "GET / HTTP/1.1" 200 -
+ * Detected change in '/app/app.py', reloading
+ * Restarting with stat
+172.17.0.1 - - [30/Nov/2026 14:20:41] "GET / HTTP/1.1" 200 -
+(base) rushikesh@Rushikeshs-MacBook-Air A7 %

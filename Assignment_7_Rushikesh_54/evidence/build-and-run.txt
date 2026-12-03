@@ -1,0 +1,18 @@
+(base) rushikesh@Rushikeshs-MacBook-Air A7 % linux 'docker build -t flask-practical:1 . 2>&1 | t
+ail -3'
+#10 writing image sha256:7832c21f4e9558f81f2283d2c48d9f6d57c08509f5f4b6b4becb06e358eb84f6 done
+#10 naming to docker.io/library/flask-practical:1 done
+#10 DONE 0.0s
+(base) rushikesh@Rushikeshs-MacBook-Air A7 % linux 'docker run -d --name flask54 -p 5000:5000 -v
+ "$PWD:/app" flask-practical:1'
+828145016a148d235eb5dd71308cb1e4d4723ad9be99f82e23c7a1baebb8b7f7
+(base) rushikesh@Rushikeshs-MacBook-Air A7 % linux 'docker ps --filter name=flask54 --format "{{
+.Names}}  {{.Ports}}"'
+flask54  0.0.0.0:5000->5000/tcp, [::]:5000->5000/tcp
+(base) rushikesh@Rushikeshs-MacBook-Air A7 % linux 'sleep 4; curl --retry 5 --retry-all-errors -
+fsS localhost:5000/'
+{
+  "message": "Hello from the Flask practical",
+  "roll": 54
+}
+(base) rushikesh@Rushikeshs-MacBook-Air A7 %

@@ -1,0 +1,19 @@
+{
+  "number": 2,
+  "title": "Add a sample average",
+  "url": "http://127.0.0.1:19545/maintainer/class-tools/pulls/2",
+  "merged": true,
+  "commit": "5e20b26cc8fa75346125bca66ff1c83a6ba6f4f6",
+  "reviews": [
+    {
+      "reviewer": "rushikesh",
+      "decision": "REQUEST_CHANGES",
+      "comment": "An empty list divides by zero. Please raise ValueError with a clear message and add a regression test."
+    },
+    {
+      "reviewer": "rushikesh",
+      "decision": "APPROVED",
+      "comment": "The empty-input guard and regression test address the review. Approved."
+    }
+  ]
+}

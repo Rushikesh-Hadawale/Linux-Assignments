@@ -1,0 +1,14 @@
+{
+  "number": 1,
+  "title": "Add calculator operations",
+  "url": "http://127.0.0.1:19545/maintainer/class-tools/pulls/1",
+  "merged": true,
+  "commit": "0fc10aa142efed12cc258c952e00d8092633fc09",
+  "reviews": [
+    {
+      "reviewer": "maintainer",
+      "decision": "APPROVED",
+      "comment": "Verified addition and subtraction with signed and equal operands. Approved."
+    }
+  ]
+}

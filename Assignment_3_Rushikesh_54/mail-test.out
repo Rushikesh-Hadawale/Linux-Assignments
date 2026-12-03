@@ -1,0 +1,6 @@
+Subject: Backup SUCCESS
+Recipient: student@example.invalid
+2026-11-30 19:49:57 IST SUCCESS backup of /Users/rushikesh/Documents/Codex/2026-11-30/the-first-file-that-i-have/work/projects/A3/sample (exit 0)
+Subject: Backup FAILED
+Recipient: student@example.invalid
+2026-11-30 19:49:57 IST FAILED backup of missing-source (exit 1)

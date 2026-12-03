@@ -1,0 +1,23 @@
+(base) rushikesh@Rushikeshs-MacBook-Air A3 % ls -1 backups
+backup_2026-01-01.tar.gz
+backup_2026-01-02.tar.gz
+backup_2026-01-03.tar.gz
+backup_2026-01-04.tar.gz
+backup_2026-01-05.tar.gz
+backup_2026-01-06.tar.gz
+(base) rushikesh@Rushikeshs-MacBook-Air A3 % ./backup_rotate.sh sample backups
+Created backup_2026-11-30.tar.gz
+Removing backup_2026-01-01.tar.gz
+Removing backup_2026-01-02.tar.gz
+2026-11-30 19:49:56 IST SUCCESS backup of /Users/rushikesh/Documents/Codex/2026-11-30/the-first-
+file-that-i-have/work/projects/A3/sample (exit 0)
+(base) rushikesh@Rushikeshs-MacBook-Air A3 % ls -1 backups
+backup_2026-01-03.tar.gz
+backup_2026-01-04.tar.gz
+backup_2026-01-05.tar.gz
+backup_2026-01-06.tar.gz
+backup_2026-11-30.tar.gz
+(base) rushikesh@Rushikeshs-MacBook-Air A3 % tar -tzf "backups/backup_$(date +%F).tar.gz"
+sample/
+sample/project.txt
+(base) rushikesh@Rushikeshs-MacBook-Air A3 %

@@ -1,0 +1,20 @@
+(base) rushikesh@Rushikeshs-MacBook-Air A3 % export PATH="$PWD/test-bin:$PATH" MAIL_TO=student@e
+xample.invalid
+(base) rushikesh@Rushikeshs-MacBook-Air A3 % ./backup_rotate.sh sample backups
+Created backup_2026-11-30.tar.gz
+2026-11-30 19:49:57 IST SUCCESS backup of /Users/rushikesh/Documents/Codex/2026-11-30/the-first-
+file-that-i-have/work/projects/A3/sample (exit 0)
+(base) rushikesh@Rushikeshs-MacBook-Air A3 % ./backup_rotate.sh missing-source backups; echo "Ex
+it status: $?"
+./backup_rotate.sh: line 17: cd: missing-source: No such file or directory
+2026-11-30 19:49:57 IST FAILED backup of missing-source (exit 1)
+Exit status: 1
+(base) rushikesh@Rushikeshs-MacBook-Air A3 % cat mail-test.out
+Subject: Backup SUCCESS
+Recipient: student@example.invalid
+2026-11-30 19:49:57 IST SUCCESS backup of /Users/rushikesh/Documents/Codex/2026-11-30/the-first-
+file-that-i-have/work/projects/A3/sample (exit 0)
+Subject: Backup FAILED
+Recipient: student@example.invalid
+2026-11-30 19:49:57 IST FAILED backup of missing-source (exit 1)
+(base) rushikesh@Rushikeshs-MacBook-Air A3 %

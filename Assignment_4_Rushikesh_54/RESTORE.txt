@@ -1,0 +1,5 @@
+To open the repository with its branch history and annotated tag:
+git clone history.bundle student-project
+cd student-project
+git log --oneline --graph --decorate --all
+git tag -l

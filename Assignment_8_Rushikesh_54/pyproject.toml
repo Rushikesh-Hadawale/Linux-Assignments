@@ -1,0 +1,10 @@
+[tool.poetry]
+name = "sales-pipeline"
+version = "1.0.0"
+description = "Aggregate sales in PostgreSQL and cache a summary in Redis"
+authors = ["Rushikesh"]
+package-mode = false
+[tool.poetry.dependencies]
+python = ">=3.12,<3.13"
+psycopg = {version = "3.2.6", extras = ["binary"]}
+redis = "5.2.1"

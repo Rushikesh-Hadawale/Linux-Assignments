@@ -1,0 +1,18 @@
+(base) rushikesh@Rushikeshs-MacBook-Air A8 % linux 'docker compose ps --format "{{.Service}}  {{
+.Status}}"'
+app  Up 4 seconds
+cache  Up 15 seconds (healthy)
+db  Up 15 seconds (healthy)
+(base) rushikesh@Rushikeshs-MacBook-Air A8 % linux 'docker ps --format "{{.Names}}  {{.Status}}"
+'
+a8-app-1  Up 4 seconds
+a8-db-1  Up 15 seconds (healthy)
+a8-cache-1  Up 15 seconds (healthy)
+flask54  Up 2 minutes
+(base) rushikesh@Rushikeshs-MacBook-Air A8 % linux 'curl -fsS localhost:18054/summary; echo'
+curl: (56) Recv failure: Connection reset by peer
+
+(base) rushikesh@Rushikeshs-MacBook-Air A8 % linux 'docker compose exec -T cache redis-cli GET s
+ales:summary'
+{"count": 3, "total": 450}
+(base) rushikesh@Rushikeshs-MacBook-Air A8 %

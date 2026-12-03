@@ -1,0 +1,4 @@
+The two pull requests were created on a local Gitea instance. The PNGs preserve the PR pages and the JSON files record the decisions and squash commit hashes.
+Restore the merged class repository with: git clone class-tools.bundle class-repo
+Restore the contributor histories with: git clone calculator-fork.bundle calc-fork
+and: git clone peer-fork.bundle peer-fork

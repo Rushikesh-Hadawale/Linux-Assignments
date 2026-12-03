@@ -1,0 +1,20 @@
+(base) rushikesh@Rushikeshs-MacBook-Air A2 % export SERVICE_MANAGER=./demo-manager.sh
+(base) rushikesh@Rushikeshs-MacBook-Air A2 % ./system_report.sh demo-http > run.txt; echo "Exit
+status: $?"
+Exit status: 0
+(base) rushikesh@Rushikeshs-MacBook-Air A2 % head -n 7 run.txt
+System report | 2026-11-30 19:49:52 IST
+Logged-in users
+rushikesh        console      Nov 29 07:36
+System load
+19:49  1 user, load averages: 3.10 2.42 2.54
+Disk usage
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+(base) rushikesh@Rushikeshs-MacBook-Air A2 % grep -E "ALERT|at or below|restarting|after check"
+run.txt
+ALERT: devfs 100% full
+Mon Nov 30 19:49:52 IST 2026: restarting demo-http
+demo-http running after check 2
+(base) rushikesh@Rushikeshs-MacBook-Air A2 % curl -fsS http://127.0.0.1:19542/
+Service monitor lab
+(base) rushikesh@Rushikeshs-MacBook-Air A2 %

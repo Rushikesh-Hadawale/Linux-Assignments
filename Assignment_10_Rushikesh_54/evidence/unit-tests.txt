@@ -1,0 +1,14 @@
+(base) rushikesh@Rushikeshs-MacBook-Air A10 % python -m unittest -v
+test_five_days (test_weather.ForecastTests.test_five_days) ... ok
+test_imperial_request (test_weather.ForecastTests.test_imperial_request) ... ok
+test_network_error (test_weather.ForecastTests.test_network_error) ... Forecast unavailable: <ur
+lopen error offline>
+ok
+test_partial_response (test_weather.ForecastTests.test_partial_response) ... ok
+test_unknown_city (test_weather.ForecastTests.test_unknown_city) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
+(base) rushikesh@Rushikeshs-MacBook-Air A10 %

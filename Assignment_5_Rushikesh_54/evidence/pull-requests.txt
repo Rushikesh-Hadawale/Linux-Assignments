@@ -1,0 +1,18 @@
+(base) rushikesh@Rushikeshs-MacBook-Air A5 % head -7 pr-1.json
+{
+  "number": 1,
+  "title": "Add calculator operations",
+  "url": "http://127.0.0.1:19545/maintainer/class-tools/pulls/1",
+  "merged": true,
+  "commit": "0fc10aa142efed12cc258c952e00d8092633fc09",
+  "reviews": [
+(base) rushikesh@Rushikeshs-MacBook-Air A5 % grep -E "merged|commit|decision" pr-2.json
+  "merged": true,
+  "commit": "5e20b26cc8fa75346125bca66ff1c83a6ba6f4f6",
+      "decision": "REQUEST_CHANGES",
+      "decision": "APPROVED",
+(base) rushikesh@Rushikeshs-MacBook-Air A5 % git -C class-tools log --oneline -3
+5e20b26 (HEAD -> main, origin/main, origin/HEAD) Add a sample average
+0fc10aa Add calculator operations
+6e6a4f5 Initial commit
+(base) rushikesh@Rushikeshs-MacBook-Air A5 %

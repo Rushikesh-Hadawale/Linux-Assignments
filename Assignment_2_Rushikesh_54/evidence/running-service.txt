@@ -1,0 +1,11 @@
+(base) rushikesh@Rushikeshs-MacBook-Air A2 % export SERVICE_MANAGER=./demo-manager.sh
+(base) rushikesh@Rushikeshs-MacBook-Air A2 % ./system_report.sh demo-http | tail -3
+/dev/disk3s3     460Gi   1.9Gi   306Gi     1%      77  3.2G    0%   /Volumes/Recovery
+ALERT: devfs 100% full
+demo-http is running
+(base) rushikesh@Rushikeshs-MacBook-Air A2 % tail -3 system_report.log
+/dev/disk3s3     460Gi   1.9Gi   306Gi     1%      77  3.2G    0%   /Volumes/Recovery
+ALERT: devfs 100% full
+demo-http is running
+(base) rushikesh@Rushikeshs-MacBook-Air A2 % kill "$(cat service.pid)"
+(base) rushikesh@Rushikeshs-MacBook-Air A2 %
