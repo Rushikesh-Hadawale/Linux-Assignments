@@ -1,9 +1,10 @@
 # Linux Assignments
 
-Practical assignments covering shell scripting, Git, Python, Docker, and AI-assisted development. Each folder contains a PDF report, project files, and screenshots of the practical.
+Practical assignments covering shell scripting, Git, Python, Docker, and AI-assisted development. Each folder contains a PDF report. Assignments 2–10 also include project files and screenshots.
 
 | Assignment | Topic |
 | --- | --- |
+| [Assignment 1](Assignment_1/) | Linux directories, permissions, symbolic links, and log cleanup |
 | [Assignment 2](Assignment_2/) | System monitoring and service recovery |
 | [Assignment 3](Assignment_3/) | Automated backups, cron, and retention |
 | [Assignment 4](Assignment_4/) | Git branching, merging, and tagging |
